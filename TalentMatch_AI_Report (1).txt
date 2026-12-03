@@ -1,0 +1,108 @@
+
+========================================
+       TALENTMATCH AI
+ Resume Analysis and Skill Matching
+========================================
+
+1. INTRODUCTION
+
+TalentMatch AI is an Artificial Intelligence
+and Natural Language Processing project.
+
+It analyses candidate resumes, identifies
+technical skills and compares them with
+internship requirements.
+
+2. PROJECT OBJECTIVES
+
+- Extract information from resumes.
+- Identify technical skills.
+- Classify candidate profiles.
+- Calculate skill matching scores.
+- Identify missing skills.
+- Compare multiple candidates.
+
+3. TECHNOLOGIES USED
+
+- Python
+- Google Colab
+- PyMuPDF
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Natural Language Processing
+
+4. METHODOLOGY
+
+Step 1: Resume PDF creation.
+Step 2: Resume text extraction.
+Step 3: Technical skill identification.
+Step 4: Candidate domain classification.
+Step 5: Skill matching.
+Step 6: Matching percentage calculation.
+Step 7: Candidate comparison.
+Step 8: Model evaluation.
+Step 9: Result visualisation.
+Step 10: Project documentation.
+
+5. EXPERIMENTAL RESULTS
+
+Three synthetic candidate profiles
+were compared against AI/ML internship
+requirements.
+
+Student A: 60%
+Student B: 100%
+Student C: 20%
+
+Student B achieved the highest
+keyword-based skill matching score.
+
+6. MODEL EVALUATION
+
+Micro Precision: 0.80
+Micro Recall: 1.00
+Micro F1-score: 0.89
+Macro F1-score: 0.67
+
+These results are based on three
+synthetic test resumes.
+
+7. LIMITATIONS
+
+- The system uses keyword-based
+  skill identification.
+- Similar words may cause incorrect
+  skill identification.
+- The test dataset is small.
+- It may not understand all skills
+  written in different formats.
+- Matching scores do not measure
+  complete candidate suitability.
+
+8. FUTURE ENHANCEMENTS
+
+- Use advanced NLP techniques.
+- Support more resume formats.
+- Improve skill extraction.
+- Use a larger test dataset.
+- Implement semantic similarity.
+- Improve candidate classification.
+
+9. CONCLUSION
+
+TalentMatch AI demonstrates how
+Python and NLP techniques can help
+analyse resumes and compare candidate
+skills with internship requirements.
+
+The system provides matching scores
+and skill gap information to support
+human reviewers.
+
+It does not automatically reject
+candidates or make final hiring decisions.
+
+========================================
+             END OF REPORT
+========================================
